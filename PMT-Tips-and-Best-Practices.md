@@ -1,6 +1,5 @@
 This page contains tips and best practices for using the PMT effectively.
 
-
 ## Everything Goes In the PMT
 
 Have you ever asked someone "Should I PMT you to do that?" Don't! The answer is always YES. Yes, put it in the PMT.
